@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact | Marah Abu Hamra</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <header>
+        <a class="logo" href="index.html">Marah Abu Hamra</a>
+        <button class="menu-btn" type="button" aria-expanded="false">Menu</button>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="projects.html">Projects</a>
+            <a class="active" href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section class="contact-box">
+            <h1>Contact</h1>
+            <p>Send a message regarding collaboration or coursework feedback.</p>
+
+            <form id="contact-form">
+                <div class="field">
+                    <label for="full-name">Full Name</label>
+                    <input id="full-name" name="fullName" type="text" required />
+                </div>
+
+                <div class="field">
+                    <label for="email">Email Address</label>
+                    <input id="email" name="email" type="email" required />
+                </div>
+
+                <div class="field">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="5" required></textarea>
+                </div>
+
+                <button class="btn btn-main" type="submit">Send Message</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Marah Abu Hamra. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

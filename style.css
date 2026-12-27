@@ -1,0 +1,273 @@
+:root {
+    --bg: #0f172a;
+    --card: #1e293b;
+    --header: #162033;
+    --text: #f1f5f9;
+    --gray: #94a3b8;
+    --blue: #38bdf8;
+    --dark: #082f49;
+    --line: #334155;
+    --round: 12px;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: var(--bg);
+    color: var(--text);
+    line-height: 24px;
+    font-size: 16px;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 40px 20px 64px 20px;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 16px 32px;
+    background-color: var(--header);
+    border-bottom: 1px solid var(--line);
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.logo {
+    color: var(--text);
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 18px;
+}
+
+nav {
+    display: flex;
+    gap: 20px;
+}
+
+nav a {
+    color: var(--gray);
+    text-decoration: none;
+    padding: 6px 10px;
+    border-radius: 8px;
+    transition: color 0.2s ease, background-color 0.2s ease;
+}
+
+nav a:hover,
+nav a.active {
+    color: var(--text);
+    background-color: var(--card);
+}
+
+.menu-btn {
+    display: none;
+    background-color: var(--card);
+    color: var(--text);
+    border: 1px solid var(--line);
+    padding: 6px 12px;
+    border-radius: 8px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.hero {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr;
+    gap: 24px;
+    align-items: center;
+    margin-bottom: 48px;
+}
+
+.tag {
+    color: var(--blue);
+    font-weight: 600;
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+h1 {
+    font-size: 38px;
+    line-height: 46px;
+    margin-bottom: 14px;
+}
+
+h2 {
+    font-size: 24px;
+    line-height: 32px;
+    margin-bottom: 14px;
+}
+
+.lead,
+.page-head p,
+.contact-box>p {
+    color: var(--gray);
+}
+
+.actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 24px;
+}
+
+.btn {
+    display: inline-block;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 15px;
+    padding: 11px 20px;
+    border-radius: 8px;
+    border: 1px solid transparent;
+    cursor: pointer;
+    transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+}
+
+.btn-main {
+    background-color: var(--blue);
+    color: var(--dark);
+}
+
+.btn-line {
+    border-color: var(--line);
+    color: var(--text);
+    background-color: transparent;
+}
+
+.box,
+.card,
+form {
+    background-color: var(--card);
+    border: 1px solid var(--line);
+    border-radius: var(--round);
+    padding: 22px;
+}
+
+.grid-3 {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.card {
+    transition: transform 0.25s ease, border-color 0.25s ease;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    border-color: var(--blue);
+}
+
+.card h3 {
+    font-size: 18px;
+    margin: 8px 0 6px 0;
+}
+
+.card p {
+    color: var(--gray);
+    font-size: 15px;
+}
+
+.badge {
+    display: inline-block;
+    font-size: 12px;
+    color: var(--blue);
+    background-color: rgba(56, 189, 248, 0.12);
+    padding: 3px 9px;
+    border-radius: 999px;
+}
+
+.page-head {
+    margin-bottom: 32px;
+}
+
+.contact-box {
+    max-width: 620px;
+}
+
+form {
+    margin-top: 22px;
+    display: grid;
+    gap: 16px;
+}
+
+.field {
+    display: grid;
+    gap: 6px;
+}
+
+label {
+    font-size: 15px;
+    font-weight: 500;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 11px 14px;
+    border-radius: 8px;
+    border: 1px solid var(--line);
+    background-color: var(--header);
+    color: var(--text);
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+}
+
+input:focus,
+textarea:focus {
+    outline: 2px solid var(--blue);
+    outline-offset: 1px;
+}
+
+footer {
+    text-align: center;
+    padding: 24px 16px;
+    border-top: 1px solid var(--line);
+    color: var(--gray);
+    font-size: 14px;
+}
+
+@media (max-width: 768px) {
+    .menu-btn {
+        display: inline-block;
+    }
+
+    nav {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        flex-direction: column;
+        background-color: var(--header);
+        border-bottom: 1px solid var(--line);
+        padding: 16px 24px;
+    }
+
+    nav.open {
+        display: flex;
+    }
+
+    h1 {
+        font-size: 30px;
+        line-height: 38px;
+    }
+
+    .hero,
+    .grid-3 {
+        grid-template-columns: 1fr;
+    }
+}
